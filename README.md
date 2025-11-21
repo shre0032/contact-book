@@ -1,7 +1,7 @@
 # Contact Book Application
 
 A modern contact management web application built with Vue 3, Vue Router 4, and Vite. This application allows users to manage their contacts with full create, read, update, and delete functionality, with data persisted in browser local storage.
-
+Live Site URL: [Live View](https://delightful-chaja-de1d5b.netlify.app/)
 ## Features
 
 - View all contacts sorted alphabetically by last name
@@ -89,7 +89,8 @@ npm run preview
 1. Click the "Add New Contact" button on the home page
 2. Fill in the contact information (First Name, Last Name, and Email are required)
 3. Click "Add Contact" to save
-
+4. Add 3-4 contacts to test everything.
+   
 ### Viewing Contact Details
 1. Click on any contact card from the home page
 2. View all stored information for that contact
