@@ -1,6 +1,7 @@
 # Contact Book Application
 
 A modern contact management web application built with Vue 3, Vue Router 4, and Vite. This application allows users to manage their contacts with full create, read, update, and delete functionality, with data persisted in browser local storage.
+
 Live Site URL: [Live View](https://delightful-chaja-de1d5b.netlify.app/)
 ## Features
 
